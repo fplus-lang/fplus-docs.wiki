@@ -14,15 +14,16 @@ Beforehand, you will need:
 # File Setup
 Before doing anything, you'll need to download the latest release from [here](https://github.com/fplus-lang/fplus/releases/). Make sure not to download the source code zip or tar.gz file.  
 Once you have downloaded the latest release, extract the files from the zip into a new folder. Then, you will want to find the program file for your system.  
-|Operating System|File|Notes|
-|----------------|----|-----|
-|Windows x64|fplus-win-x64.exe||
-|Windows Arm 64|fplus-win-arm64.exe||
-|Windows x86||Currently there is no release/build for Windows x86/32 bit.|
-|macOS x64|fplus-macos-x64||
-|macOS Arm 64|fplus-macos-arm64||
-|Linux x64|fplus-linux-x64||
-|Linux Arm 64|fplus-linux-arm64||
+|Operating System|File|Notes|  
+|----------------|----|-----|  
+|Windows x64|fplus-win-x64.exe||  
+|Windows Arm 64|fplus-win-arm64.exe||  
+|Windows x86||Currently there is no release/build for Windows x86/32 bit.|  
+|macOS x64|fplus-macos-x64||  
+|macOS Arm 64|fplus-macos-arm64||  
+|Linux x64|fplus-linux-x64||  
+|Linux Arm 64|fplus-linux-arm64||  
+
 Once you have found the program file for your system, copy it to your clipboard with Ctrl+C for later.  
 Now you will want to make a new folder using your file explorer. You should name it based on what the project you're making is going to be.  
 Once you have made a new folder, do Ctrl+V to paste in the program file from earlier.  
